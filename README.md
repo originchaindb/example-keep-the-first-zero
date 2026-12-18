@@ -1,6 +1,6 @@
 # Keep the first zero
 
-**Postal sorting** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3102) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#keep-the-first-zero)
+**Postal sorting** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3102)
 
 **Can two zeros change a destination?** A sorting desk receives zone codes that look like numbers. Converting them to numbers would send two very different places into the same folder.
 
